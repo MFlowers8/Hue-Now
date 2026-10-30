@@ -10,10 +10,12 @@ export default defineConfig({
     VitePWA({
       registerType: 'autoUpdate',
       manifest: {
-        name: 'Hue & Now',
-        short_name: 'Hue & Now',
-        description: 'Daily color photography challenge',
-        theme_color: '#ffffff',
+        name: 'HUE&NOW',
+        short_name: 'Hue&Now',
+        description: 'Explore the World in Color - Daily Photography Challenge',
+        theme_color: '#121212',
+        background_color: '#121212',
+        display: 'standalone',
         icons: [
           {
             src: 'pwa-192x192.png',
