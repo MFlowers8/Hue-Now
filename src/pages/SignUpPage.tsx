@@ -142,6 +142,7 @@ export default function SignUpPage() {
         } else if (error.message.includes('Signup is disabled')) {
           setError('Signups are currently disabled. Please try again later.')
         } else {
+          console.log(error.message)
           setError('Something went wrong. Please try again later.')
         }
       } else {
