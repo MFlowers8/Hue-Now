@@ -10,6 +10,9 @@ export default function SplashScreen() {
 
   return (
     <div className="relative flex min-h-screen w-full flex-col justify-between bg-gradient-to-b from-neutral-900 via-neutral-950 to-black p-8 text-white select-none">
+      
+      {/* Light Burst */}
+      <div className="pointer-events-none absolute z-0 bottom-0 right-0 h-72 w-72 rounded-full bg-amber-100/50 blur-3xl" />
  
       {/* Center: Main Logo Title */}
       <div className="pt-12 flex flex-col items-center justify-center text-center my-auto">
@@ -19,7 +22,7 @@ export default function SplashScreen() {
       </div>
 
       {/* Bottom Area: Tagline + Get Started Action */}
-      <div className="flex items-end justify-between pb-8">
+      <div className="flex items-end justify-between pb-8 z-10">
 
         {/* Left: Large tagline text */}
         <p className="text-4xl font-semibold text-neutral-200 leading-tight">
