@@ -38,7 +38,7 @@ HUE&NOW challenges users every day with a specific target color name and shade. 
 This diagram outlines the planned screens, camera/canvas capture workflow, and navigation routes guiding development in React, TypeScript, and Tailwind CSS.
 
 <p align="center">
-    <img src="/docs/images/screenshot-splashscreen.png)" alt="Splashscreen" width="600" />
+    <img src="docs/images/screenshot-splashscreen.png)" alt="Splashscreen" width="600" />
 </p>
 
 ![Screenshot of Splashscreen](/docs/images/screenshot-splashscreen.png)
