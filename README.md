@@ -15,34 +15,38 @@ HUE&NOW challenges users every day with a specific target color name and shade. 
 - [x] Project architecture, routing, and layout system (`AppLayout`, `BottomNav`, `ProtectedRoute`)
 - [x] Supabase database schema, RLS policies, and storage bucket
 - [x] Authentication — Signup (with live username availability check), Login, and email confirmation flow
-- `colorUtils.ts` — deterministic daily color engine using `color-name-list` (~9,000 filtered shades)
-- Home Page — yesterday/today state machine, dynamic solid background color, photo carousel
-- Color Reveal Page — 4-step animated reveal with tap-to-skip
-- Camera Page — live viewfinder, front/back toggle, unrevealed guard, 6-photo limit guard
+- [x] `colorUtils.ts` — deterministic daily color engine using `color-name-list` (~9,000 filtered shades)
+- [x] Home Page — yesterday/today state machine, dynamic solid background color, photo carousel
+- [x] Color Reveal Page — 4-step animated reveal with tap-to-skip
+- [x] Camera Page — live viewfinder, front/back toggle, unrevealed guard, 6-photo limit guard
 
 ### In Progress / Planned
 
 - [ ] Compare Page — Canvas tap-to-pixel eyedropper, Delta-E scoring, "Add to Collection" / "Retake"
-- Grid Page — collection view with "Back Home" button viewing all photos taken that day
-- Profile Page — monthly calendar archive
-- Day Detail Page — past-day photo viewer
-- Settings Page — avatar upload, username edit, Public/Location/Notifications toggles
-- PWA configuration — Vite PWA plugin, web app manifest, offline caching, installability
-- Push Notifications — daily color drop reminder (optional)
+- [ ] Grid Page — collection view with "Back Home" button viewing all photos taken that day
+- [ ] Profile Page — monthly calendar archive
+- [ ] Day Detail Page — past-day photo viewer
+- [ ] Settings Page — avatar upload, username edit, Public/Location/Notifications toggles
+- [ ] PWA configuration — Vite PWA plugin, web app manifest, offline caching, installability
+- [ ] Push Notifications — daily color drop reminder (optional)
 
 ---
 
 ## Design & UI Flow
 
 ![UI screens exported from Figma](/docs/images/figma-ui-flow.png)
+This diagram outlines the planned screens, camera/canvas capture workflow, and navigation routes guiding development in React, TypeScript, and Tailwind CSS.
+
+<p align="center">
+    <img src="/docs/images/screenshot-splashscreen.png)" alt="Splashscreen" width="600" />
+</p>
+
 ![Screenshot of Splashscreen](/docs/images/screenshot-splashscreen.png)
 ![Screenshot of Login Page](/docs/images/screenshot-login.PNG)
 ![Screenshot of Home Page Before color reveal](/docs/images/screenshot-precolor.PNG)
 ![Screenshot of Color Reveal Page](/docs/images/screenshot-colorReveal.PNG)
 ![Screenshot of Home page after color reveal](/docs/images/screenshot-postcolorReveal.PNG)
 ![Screenshot of Camera Page](/docs/images/screenshot-camera.PNG)
-
-This diagram outlines the planned screens, camera/canvas capture workflow, and navigation routes guiding development in React, TypeScript, and Tailwind CSS.
 
 ---
 
