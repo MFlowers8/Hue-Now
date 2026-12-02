@@ -41,7 +41,7 @@ This diagram outlines the planned screens, camera/canvas capture workflow, and n
 ## App Screenshots
 
 <p align="center">
-  <img src="./docs/images/screenshot-splashscreen.PNG" alt="Splashscreen" width="240" />
+  <img src="./docs/images/screenshot-splashscreen.png" alt="Splashscreen" width="240" />
   <img src="./docs/images/screenshot-login.PNG" alt="Login Page" width="240" />
   <img src="./docs/images/screenshot-precolor.PNG" alt="Home Page Before Color Reveal" width="240" />
 </p>
