@@ -34,6 +34,27 @@ HUE&NOW challenges users every day with a specific target color name and shade. 
 
 ## Design & UI Flow
 
+![UI screens exported from Figma](./docs/images/figma-ui-flow.png)
+
+This diagram outlines the planned screens, camera/canvas capture workflow, and navigation routes guiding development in React, TypeScript, and Tailwind CSS.
+
+## App Screenshots
+
+<p align="center">
+  <img src="./docs/images/screenshot-splashscreen.PNG" alt="Splashscreen" width="240" />
+  <img src="./docs/images/screenshot-login.PNG" alt="Login Page" width="240" />
+  <img src="./docs/images/screenshot-precolor.PNG" alt="Home Page Before Color Reveal" width="240" />
+</p>
+
+<p align="center">
+  <img src="./docs/images/screenshot-colorReveal.PNG" alt="Color Reveal Page" width="240" />
+  <img src="./docs/images/screenshot-postcolorReveal.PNG" alt="Home Page After Color Reveal" width="240" />
+  <img src="./docs/images/screenshot-camera.PNG" alt="Camera Page" width="240" />
+</p>
+
+```
+## Design & UI Flow
+
 ![UI screens exported from Figma](/docs/images/figma-ui-flow.png)
 This diagram outlines the planned screens, camera/canvas capture workflow, and navigation routes guiding development in React, TypeScript, and Tailwind CSS.
 
@@ -47,6 +68,7 @@ This diagram outlines the planned screens, camera/canvas capture workflow, and n
 ![Screenshot of Color Reveal Page](/docs/images/screenshot-colorReveal.PNG)
 ![Screenshot of Home page after color reveal](/docs/images/screenshot-postcolorReveal.PNG)
 ![Screenshot of Camera Page](/docs/images/screenshot-camera.PNG)
+```
 
 ---
 
