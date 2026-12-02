@@ -52,24 +52,6 @@ This diagram outlines the planned screens, camera/canvas capture workflow, and n
   <img src="./docs/images/screenshot-camera.PNG" alt="Camera Page" width="240" />
 </p>
 
-```
-## Design & UI Flow
-
-![UI screens exported from Figma](/docs/images/figma-ui-flow.png)
-This diagram outlines the planned screens, camera/canvas capture workflow, and navigation routes guiding development in React, TypeScript, and Tailwind CSS.
-
-<p align="center">
-    <img src="docs/images/screenshot-splashscreen.png)" alt="Splashscreen" width="600" />
-</p>
-
-![Screenshot of Splashscreen](/docs/images/screenshot-splashscreen.png)
-![Screenshot of Login Page](/docs/images/screenshot-login.PNG)
-![Screenshot of Home Page Before color reveal](/docs/images/screenshot-precolor.PNG)
-![Screenshot of Color Reveal Page](/docs/images/screenshot-colorReveal.PNG)
-![Screenshot of Home page after color reveal](/docs/images/screenshot-postcolorReveal.PNG)
-![Screenshot of Camera Page](/docs/images/screenshot-camera.PNG)
-```
-
 ---
 
 ## Features
