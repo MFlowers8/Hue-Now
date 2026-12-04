@@ -166,7 +166,7 @@ export default function HomePage() {
     <div
       className="relative min-h-screen w-full flex flex-col justify-between transition-colors duration-700 ease-in-out select-none px-6 pt-10 pb-6"
       style={{
-        background: `linear-gradient(180deg, ${activeColorHex}ee 0%, ${activeColorHex}ee 35%, #ffffff 100%)`,
+        background: `linear-gradient(180deg, ${activeColorHex}ee 0%, ${activeColorHex}ee 20%, #ffffff 100%)`,
       }}
     >
       {/* 1. Header Section */}
@@ -219,7 +219,7 @@ export default function HomePage() {
               {/* Match Score Badge */}
               <div className="absolute top-3 right-3 rounded-full bg-black/60 px-3 py-1 text-[11px] font-semibold text-white backdrop-blur-md border border-white/10">
                 Match:{" "}
-                {Math.max(0, Math.round(100 - currentPhoto.delta_e_score))}%
+                {Math.max(0, Math.round(100 - currentPhoto.delta_e_score * 2))}%
               </div>
             </div>
 

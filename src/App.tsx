@@ -67,6 +67,7 @@ export default function App() {
             <Route path="/reveal" element={<ColorRevealPage />} />
             <Route path="/compare" element={<ComparePage />} />
             <Route path="/grid" element={<GridPage />} />
+            <Route path="/grid/:date" element={<GridPage />} />
           </Route>
 
           {/* Catch-all */}

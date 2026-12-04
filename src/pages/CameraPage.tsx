@@ -201,11 +201,8 @@ export default function CameraPage() {
             Collection Complete!
           </h1>
           <p className="mt-2 text-sm text-white/80 max-w-xs leading-relaxed">
-            You've taken all 6 photos for today's color{" "}
-            <span className="text-white font-semibold">
-              ({targetColor?.name})
-            </span>
-            . Check back tomorrow for a new color!
+            You've taken all 6 photos for today's color. Check back tomorrow for
+            a new color!
           </p>
           <button
             onClick={() => navigate("/grid")}

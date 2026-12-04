@@ -16,6 +16,9 @@ export default defineConfig({
         theme_color: "#121212",
         background_color: "#121212",
         display: "standalone",
+        orientation: "portrait",
+        scope: "/",
+        start_url: "/splash",
         icons: [
           {
             src: "pwa-192x192.png",

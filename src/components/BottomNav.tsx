@@ -12,7 +12,7 @@ export default function BottomNav() {
   ];
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-50 flex h-20 items-center justify-around border-t border-white/10 bg-neutral-950/80 px-6 backdrop-blur-lg">
+    <nav className="fixed bottom-0 left-0 right-0 z-50 flex h-20 items-center justify-around border-t border-white/10 bg-neutral-900/30 px-6 backdrop-blur-lg">
       {navItems.map((item) => {
         const Icon = item.icon;
         // Active check: matches path exactly, or handles sub-routes
@@ -28,7 +28,7 @@ export default function BottomNav() {
             aria-label={item.label}
             className={`flex flex-col items-center justify-center gap-1 transition-all duration-200 ${
               isActive
-                ? "scale-105 text-white"
+                ? "scale-105 text-black"
                 : "text-neutral-500 hover:text-neutral-300"
             }`}
           >
