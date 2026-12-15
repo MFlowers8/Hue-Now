@@ -19,14 +19,13 @@ HUE&NOW challenges users every day with a specific target color name and shade. 
 - [x] Home Page — yesterday/today state machine, dynamic solid background color, photo carousel
 - [x] Color Reveal Page — 4-step animated reveal with tap-to-skip
 - [x] Camera Page — live viewfinder, front/back toggle, unrevealed guard, 6-photo limit guard
+- [x] Compare Page — Canvas tap-to-pixel eyedropper, Delta-E scoring, "Add to Collection" / "Retake"
+- [x] Grid Page — collection view with "Back Home" button viewing all photos taken that day
+- [x] Profile Page — monthly calendar archive
+- [x] PWA configuration — Vite PWA plugin, web app manifest, offline caching, installability
 
 ### In Progress / Planned
-
-- [ ] Compare Page — Canvas tap-to-pixel eyedropper, Delta-E scoring, "Add to Collection" / "Retake"
-- [ ] Grid Page — collection view with "Back Home" button viewing all photos taken that day
-- [ ] Profile Page — monthly calendar archive
 - [ ] Settings Page — avatar upload, username edit, Public/Location/Notifications toggles
-- [ ] PWA configuration — Vite PWA plugin, web app manifest, offline caching, installability
 - [ ] Push Notifications — daily color drop reminder (optional)
 
 ---
