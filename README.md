@@ -22,7 +22,7 @@ HUE&NOW challenges users every day with a specific target color name and shade. 
 - [x] Compare Page — Canvas tap-to-pixel eyedropper, Delta-E scoring, "Add to Collection" / "Retake"
 - [x] Grid Page — collection view with "Back Home" button viewing all photos taken that day
 - [x] Profile Page — monthly calendar archive
-- [x] PWA configuration — Vite PWA plugin, web app manifest, offline caching, installability
+- [x] PWA configuration — Vite PWA plugin, web app manifest
 
 ### In Progress / Planned
 - [ ] Settings Page — avatar upload, username edit, Public/Location/Notifications toggles
