@@ -95,25 +95,6 @@ export default function SettingsPage() {
     fetchSettings();
   }, [user]);
 
-  // ─── 2. Handle Toggle Change ───────────────────────────────────────────────
-  const handleToggle = async (key: keyof typeof toggles) => {
-    const newValue = !toggles[key];
-
-    // Optimistic UI update — update locally first
-    setToggles((prev) => ({ ...prev, [key]: newValue }));
-
-    try {
-      await supabase
-        .from("profiles")
-        .update({ [key]: newValue })
-        .eq("id", user!.id);
-    } catch (err) {
-      // Revert on failure
-      console.error("Error updating setting:", err);
-      setToggles((prev) => ({ ...prev, [key]: !newValue }));
-    }
-  };
-
   // ─── 3. Handle Log Out ─────────────────────────────────────────────────────
   const handleLogOut = async () => {
     setLoggingOut(true);
@@ -185,74 +166,7 @@ export default function SettingsPage() {
         </button>
       </div>
 
-      {/* ── 3. Toggle Settings ─────────────────────────────────────────────── */}
-      <div className="mx-5 flex flex-col gap-2 mb-6">
-        <p className="text-[11px] uppercase tracking-widest text-neutral-500 font-bold px-1 mb-1">
-          Preferences
-        </p>
-
-        {TOGGLE_SETTINGS.map((setting) => (
-          <div
-            key={setting.key}
-            className="flex items-center justify-between rounded-2xl bg-white/5 border border-white/10 px-4 py-4"
-          >
-            <div className="flex flex-col gap-0.5">
-              <span className="text-sm font-semibold text-white">
-                {setting.label}
-              </span>
-              <span className="text-xs text-neutral-400">
-                {setting.description}
-              </span>
-            </div>
-
-            {/* Toggle Switch */}
-            <button
-              onClick={() => handleToggle(setting.key)}
-              aria-label={`Toggle ${setting.label}`}
-              className={`relative h-7 w-12 rounded-full transition-colors duration-300 focus:outline-none ${
-                toggles[setting.key] ? "bg-white" : "bg-neutral-700"
-              }`}
-            >
-              <span
-                className={`absolute top-1 h-5 w-5 rounded-full shadow-md transition-all duration-300 ${
-                  toggles[setting.key]
-                    ? "left-6 bg-neutral-950"
-                    : "left-1 bg-neutral-400"
-                }`}
-              />
-            </button>
-          </div>
-        ))}
-      </div>
-
-      {/* ── 4. App Info Section ────────────────────────────────────────────── */}
-      <div className="mx-5 flex flex-col gap-2 mb-8">
-        <p className="text-[11px] uppercase tracking-widest text-neutral-500 font-bold px-1 mb-1">
-          About
-        </p>
-
-        {[
-          { label: "Privacy Policy", path: "/privacy" },
-          { label: "Terms of Service", path: "/terms" },
-        ].map((item) => (
-          <button
-            key={item.label}
-            onClick={() => navigate(item.path)}
-            className="flex items-center justify-between rounded-2xl bg-white/5 border border-white/10 px-4 py-4 transition-all active:scale-[0.98] hover:bg-white/10"
-          >
-            <span className="text-sm font-semibold text-white">
-              {item.label}
-            </span>
-            <ChevronRight className="h-4 w-4 text-neutral-500" />
-          </button>
-        ))}
-
-        <p className="text-center text-[11px] text-neutral-600 mt-2">
-          Hue & Now · Version 1.0.0
-        </p>
-      </div>
-
-      {/* ── 5. Log Out Button ──────────────────────────────────────────────── */}
+      {/* ── 2. Log Out Button ──────────────────────────────────────────────── */}
       <div className="mx-5 mt-auto">
         <button
           onClick={handleLogOut}
