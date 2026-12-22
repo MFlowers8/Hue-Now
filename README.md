@@ -55,6 +55,18 @@ This diagram outlines the planned screens, camera/canvas capture workflow, and n
   <img src="./docs/images/screenshot-camera.PNG" alt="Camera Page" width="240" />
 </p>
 
+<p align="center">
+  <img src="./docs/images/screenshot-compare.PNG" alt="Color Compare Page" width="240" />
+  <img src="./docs/images/screenshot-grid1.PNG" alt="Grid Page with one picture" width="240" />
+  <img src="./docs/images/screenshot-grid4.PNG" alt="Grid Page with 4 pictures" width="240" />
+</p>
+
+<p align="center">
+  <img src="./docs/images/screenshot-pictures.PNG" alt="Home Page with pictures" width="240" />
+  <img src="./docs/images/screenshot-profile.PNG" alt="Profile Page" width="240" />
+  <img src="./docs/images/screenshot-editProfile.PNG" alt="Settings Page" width="240" />
+</p>
+
 ---
 
 ## Features
