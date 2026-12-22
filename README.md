@@ -2,7 +2,15 @@
 
 > **Explore the World in Color.** A daily color-hunting Progressive Web App (PWA).
 
-> **Status:** Work in Progress — core workflows and PWA capabilities are actively under development.
+## Current Status
+HUE&NOW is fully functional as a PWA with core features 
+implemented. The following enhancements are planned for 
+future iterations:
+### Future Features
+- [ ] Social feed / public profile discovery
+- [ ] Push notifications for daily color reveal reminder
+- [ ] Offline mode / service worker caching
+- [ ] Geolocation tagging for captured photos (opt-in)
 
 HUE&NOW challenges users every day with a specific target color name and shade. Throughout the day (12:00 AM – 11:59 PM), users capture live photos of matching objects around them, use an interactive eyedropper to pinpoint their intended target color, and see how closely their find matches the target using perceptual color difference scoring (Delta-E). Users take up to six pictures a day and can explore their color journey over time through a monthly calendar archive.
 
@@ -23,10 +31,7 @@ HUE&NOW challenges users every day with a specific target color name and shade. 
 - [x] Grid Page — collection view with "Back Home" button viewing all photos taken that day
 - [x] Profile Page — monthly calendar archive
 - [x] PWA configuration — Vite PWA plugin, web app manifest
-
-### In Progress / Planned
-- [ ] Settings Page — avatar upload, username edit, Public/Location/Notifications toggles
-- [ ] Push Notifications — daily color drop reminder (optional)
+- [x] Settings Page — avatar upload, username edit, Public/Location/Notifications toggles
 
 ---
 
@@ -41,7 +46,7 @@ This diagram outlines the planned screens, camera/canvas capture workflow, and n
 <p align="center">
   <img src="./docs/images/screenshot-splashscreen.png" alt="Splashscreen" width="240" />
   <img src="./docs/images/screenshot-login.PNG" alt="Login Page" width="240" />
-  <img src="./docs/images/screenshot-precolor.PNG" alt="Home Page Before Color Reveal" width="240" />
+  <img src="./docs/images/screenshot-precolorReveal.PNG" alt="Home Page Before Color Reveal" width="240" />
 </p>
 
 <p align="center">
